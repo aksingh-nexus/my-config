@@ -1,0 +1,64 @@
+font:
+  size: 18
+  offset:
+    y: 16
+  glyph_offset:
+    y: 9
+  normal:
+    family: "SFMono Nerd Font"
+
+window:
+  padding:
+    x: 5
+    y: 5
+  dimensions:
+    columns: 120
+    lines: 40
+  opacity: 0.98
+  decorations: buttonless
+
+cursor:
+  unfocused_hollow: true
+  style:
+    blinking: Never
+
+env:
+  TERM: xterm-256color
+
+scrolling:
+  history: 2000
+  auto_scroll: true
+
+#######################################
+##      START OF COLOR SCHEMES       ##
+#######################################
+
+schemes:
+  gruvbox-dark: &gruvbox-dark
+    primary:
+      background: '#1b1b1b'
+      foreground: '#ebdbb2'
+    normal:
+      black:   '#282828'
+      red:     '#cc241d'
+      green:   '#98971a'
+      yellow:  '#d79921'
+      blue:    '#458588'
+      magenta: '#b16286'
+      cyan:    '#689d6a'
+      white:   '#a89984'
+    bright:
+      black:   '#928374'
+      red:     '#fb4934'
+      green:   '#b8bb26'
+      yellow:  '#fabd2f'
+      blue:    '#83a598'
+      magenta: '#d3869b'
+      cyan:    '#8ec07c'
+      white:   '#ebdbb2'
+
+colors: *gruvbox-dark
+
+#######################################
+##       END OF COLOR SCHEMES        ##
+#######################################
